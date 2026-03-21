@@ -1,8 +1,8 @@
-matrix = [[1, 2], [3, 4], [5, 6]]
+data = [[10, 20], [30, 40], [50, 60]]
 
-copy_matrix = matrix.copy()
+update_data = list(data)
 
-copy_matrix[0][1] = 99
+update_data[1][1] = 99
 
-print("Original Matrix:", matrix)
-print("Copied Matrix:", copy_matrix)
+print("Original data:", data)
+print("Updated data:", update_data)
